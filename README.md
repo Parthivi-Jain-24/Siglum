@@ -52,3 +52,7 @@ npm run test     # Run Vitest unit tests
 
 - **No MCA lookup:** Siglum validates structure, character classes, and code tables only; it does not verify whether a company or LLP is active or registered with the Ministry of Corporate Affairs (MCA).
 - **Code tables:** State/UT and company-type codes are compiled from third-party/public MCA references and may not reflect future administrative additions or legacy edge cases.
+
+## Note
+
+- **Antigravity has no direct share link that I could find, so its full chats are in the ai-chats folder.**
